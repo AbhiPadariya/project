@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhi Padariya | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Abhi Padariya, a Computer Science & Engineering Student and Aspiring Web Developer.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav__logo-wrapper">
+                <div class="nav__logo">
+                    <span id="nav-logo-btn" style="cursor: pointer;">A</span><span>bhi.</span>
+                </div>
+
+                <div class="logo__socials" id="logo-socials">
+                    <a href="https://www.linkedin.com/" target="_blank" class="logo__social-link">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/" target="_blank" class="logo__social-link">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/1FvTX6QteF/" target="_blank" class="logo__social-link">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/abhiii2809" target="_blank" class="logo__social-link">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active-link">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">About</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#skills" class="nav__link">Skills</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#projects" class="nav__link">Projects</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#education" class="nav__link">Education</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="nav__close" id="nav-close">
+                    <i class="fa-solid fa-xmark"></i>
+                </div>
+            </div>
+
+            <div class="nav__btns">
+                <!-- Theme Change Button -->
+                <i class="fa-regular fa-moon change-theme" id="theme-button"></i>
+
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="home" id="home">
+            <div class="home__container container grid">
+                <div class="home__content">
+                    <div class="home__img">
+                        <img src="assets/IMG-20260117-WA0016.jpg" alt="Abhi Padariya" class="home__blob-img">
+                    </div>
+
+                    <div class="home__data">
+                        <h1 class="home__title">Hi, I'm Abhi Padariya</h1>
+                        <h3 class="home__subtitle">Aspiring Web Developer</h3>
+                        <p class="home__description">A passionate Computer Science student crafting modern web
+                            experiences.</p>
+                        <a href="#contact" class="button button--flex">
+                            Contact Me <i class="fa-regular fa-paper-plane button__icon"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <h2 class="section__title">About Me</h2>
+            <span class="section__subtitle">My introduction</span>
+
+            <div class="about__container container grid">
+                <!-- Replace with actual about image if available, else standard placeholder/graphic -->
+                <div class="about__img">
+                    <img src="assets/profile.jpg" alt="About Image" style="border-radius: .5rem;">
+                </div>
+
+                <div class="about__data">
+                    <p class="about__description">
+                        I’m a passionate web developer specializing in building modern, responsive, and user-friendly
+                        websites. I focus on clean code, performance, and elegant design to create digital experiences
+                        that deliver real value.
+                    </p>
+                    <div class="about__buttons">
+                        <!-- Add actual resume link later -->
+                        <a href="#" download="" class="button button--flex">
+                            Download CV <i class="fa-solid fa-file-arrow-down button__icon"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section" id="skills">
+            <h2 class="section__title">Skills</h2>
+            <span class="section__subtitle">My technical level</span>
+
+            <div class="skills__container container grid">
+                <div class="skills__content">
+                    <h3 class="skills__title">Frontend Development</h3>
+
+                    <div class="skills__box">
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class="fa-solid fa-check-circle skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">HTML</h3>
+                                    <span class="skills__level">Advanced</span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="fa-solid fa-check-circle skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">CSS</h3>
+                                    <span class="skills__level">Intermediate</span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="fa-solid fa-check-circle skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">JavaScript</h3>
+                                    <span class="skills__level">Intermediate</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills__content">
+                    <h3 class="skills__title">Backend Development</h3>
+
+                    <div class="skills__box">
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class="fa-solid fa-check-circle skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">PHP</h3>
+                                    <span class="skills__level">Intermediate</span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="fa-solid fa-check-circle skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">MySQL</h3>
+                                    <span class="skills__level">Intermediate</span>
+                                </div>
+                            </div>
+                            <div class="skills__data">
+                                <i class="fa-solid fa-check-circle skills__icon"></i>
+                                <div>
+                                    <h3 class="skills__name">Git</h3>
+                                    <span class="skills__level">Basic</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <h2 class="section__title">Projects</h2>
+            <span class="section__subtitle">Most recent work</span>
+
+            <div class="projects__container container grid">
+                <!-- Project 1 -->
+                <div class="projects__content">
+                    <div class="projects__data">
+                        <h3 class="projects__title">Hostel Management System</h3>
+                        <p class="projects__description">A web-based application to manage hostel operations, including
+                            room allocation, fee management, and student records.</p>
+                        <div class="projects__technologies">
+                            <span class="projects__tech">PHP</span>
+                            <span class="projects__tech">MySQL</span>
+                            <span class="projects__tech">HTML/CSS</span>
+                        </div>
+                        <a href="#" class="button button--small button--link" id="open-project-modal">
+                            View Details <i class="fa-solid fa-arrow-right button__icon"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Add more projects here -->
+            </div>
+        </section>
+
+        <!-- Qualification Section -->
+        <section class="qualification section" id="education">
+            <h2 class="section__title">Qualification</h2>
+            <span class="section__subtitle">My personal journey</span>
+
+            <div class="qualification__container container">
+                <div class="qualification__tabs">
+                    <div class="qualification__button button--flex qualification__active" data-target="#education">
+                        <i class="fa-solid fa-graduation-cap qualification__icon"></i>
+                        Education
+                    </div>
+                    <div class="qualification__button button--flex" data-target="#work">
+                        <i class="fa-solid fa-briefcase qualification__icon"></i>
+                        Work
+                    </div>
+                </div>
+
+                <div class="qualification__sections">
+                    <!-- Education Content -->
+                    <div class="qualification__content qualification__active" data-content id="education">
+                        <!-- Qualification 1 -->
+                        <div class="qualification__data">
+                            <div>
+                                <h3 class="qualification__title">Secondary Education</h3>
+                                <span class="qualification__subtitle">JAY AMBE GROUP OF SCHOOL</span>
+                                <div class="qualification__calendar">
+                                    <i class="fa-regular fa-calendar-alt"></i> 2022 - 2023
+                                </div>
+                            </div>
+
+                            <div>
+                                <span class="qualification__rounder"></span>
+                                <span class="qualification__line"></span>
+                            </div>
+
+                            <!-- Empty Div for right side alignment -->
+                            <div></div>
+                        </div>
+
+                        <!-- Qualification 2 -->
+                        <div class="qualification__data">
+                            <div>
+                                <h3 class="qualification__title">Diploma in CSE</h3>
+                                <span class="qualification__subtitle">Drs. Kiran & Pallavi Patel Global University
+                                    (KPGU), Vadodara</span>
+                                <div class="qualification__calendar">
+                                    <i class="fa-regular fa-calendar-alt"></i> 2023 - 2026
+                                </div>
+                            </div>
+
+                            <div>
+                                <span class="qualification__rounder"></span>
+                                <span class="qualification__line"></span>
+                            </div>
+
+                            <!-- Empty Div for right side alignment -->
+                            <div></div>
+                        </div>
+                    </div>
+
+                    <!-- Work Content -->
+                    <div class="qualification__content" data-content id="work">
+                        <div class="qualification__data">
+                            <div></div>
+                            <div>
+                                <span class="qualification__rounder"></span>
+                                <span class="qualification__line"></span>
+                            </div>
+                            <div>
+                                <h3 class="qualification__title">Intern</h3>
+                                <span class="qualification__subtitle">Ultron Technology</span>
+                                <div class="qualification__calendar">
+                                    <i class="fa-regular fa-calendar-alt"></i> 2025 - Present
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <h2 class="section__title">Contact Me</h2>
+            <span class="section__subtitle">Get in touch</span>
+
+            <div class="contact__container container grid">
+                <div class="contact__content">
+                    <h3 class="contact__title">Talk to me</h3>
+
+                    <div class="contact__info">
+                        <div class="contact__card">
+                            <i class="fa-regular fa-envelope contact__card-icon"></i>
+                            <h3 class="contact__card-title">Email</h3>
+                            <span class="contact__card-data">abhipadariya09@gmail.com</span>
+                            <a href="mailto:abhipadariya09@gmail.com" class="contact__button">Write me <i
+                                    class="fa-solid fa-arrow-right contact__button-icon"></i></a>
+                        </div>
+
+                        <div class="contact__card">
+                            <i class="fa-brands fa-whatsapp contact__card-icon"></i>
+                            <h3 class="contact__card-title">Whatsapp</h3>
+                            <span class="contact__card-data">+91 9327663464</span>
+                            <a href="https://api.whatsapp.com/send?phone=9327663464&text=Hello, more information!"
+                                class="contact__button">Write me <i
+                                    class="fa-solid fa-arrow-right contact__button-icon"></i></a>
+                        </div>
+
+                        <div class="contact__card">
+                            <i class="fa-brands fa-linkedin-in contact__card-icon"></i>
+                            <h3 class="contact__card-title">LinkedIn</h3>
+                            <span class="contact__card-data">Abhi Padariya</span>
+                            <a href="https://www.linkedin.com/" target="_blank" class="contact__button">Connect <i
+                                    class="fa-solid fa-arrow-right contact__button-icon"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact__content">
+                    <h3 class="contact__title">Write me your project</h3>
+
+                    <form action="" class="contact__form">
+                        <div class="contact__form-div">
+                            <label class="contact__form-tag">Name</label>
+                            <input type="text" placeholder="Insert your name" class="contact__form-input">
+                        </div>
+
+                        <div class="contact__form-div">
+                            <label class="contact__form-tag">Mail</label>
+                            <input type="email" placeholder="Insert your email" class="contact__form-input">
+                        </div>
+
+                        <div class="contact__form-div contact__form-area">
+                            <label class="contact__form-tag">Project</label>
+                            <textarea name="" id="" cols="30" rows="10" placeholder="Write your project"
+                                class="contact__form-input"></textarea>
+                        </div>
+
+                        <button class="button button--flex">
+                            Send Message <i class="fa-regular fa-paper-plane button__icon"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Modal -->
+        <div class="project-modal" id="project-modal">
+            <div class="project-modal__content">
+                <i class="fa-solid fa-xmark project-modal__close" id="project-modal-close"></i>
+                <h3 class="project-modal__title">Hostel Management System</h3>
+                <p class="project-modal__description">Here are some images of the Hostel Management System project. You
+                    can replace these placeholder images with actual project screenshots.</p>
+                <div class="project-modal__images">
+                    <img src="assets/hms-project-img-1.png" alt="HMS Login Page" class="project-modal__img">
+                    <img src="assets/hms-project-img-2.png" alt="HMS Admin Dashboard" class="project-modal__img">
+                    <img src="assets/hms-project-img-3.png" alt="HMS Student Registration" class="project-modal__img">
+                    <img src="assets/hms-project-img-4.png" alt="HMS Room Details" class="project-modal__img">
+                    <img src="assets/hms-project-img-5.png" alt="HMS Fee Details" class="project-modal__img">
+                    <img src="assets/hms-project-img-6.png" alt="HMS User Profile" class="project-modal__img">
+                    <img src="assets/hms-project-img-7.png" alt="HMS Settings" class="project-modal__img">
+                    <img src="assets/hms-project-img-8.png" alt="HMS View Students" class="project-modal__img">
+                    <img src="assets/hms-project-img-9.png" alt="HMS Edit Profile" class="project-modal__img">
+                    <img src="assets/hms-project-img-10.png" alt="HMS Additional Features" class="project-modal__img">
+                    <img src="assets/hms-project-img-11.png" alt="HMS Detailed View" class="project-modal__img">
+                    <img src="assets/hms-project-img-12.png" alt="HMS System Overview" class="project-modal__img">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__bg">
+            <div class="footer__container container grid">
+                <div>
+                    <h1 class="footer__title">Abhi</h1>
+                    <span class="footer__subtitle">Web Developer</span>
+                </div>
+
+                <ul class="footer__links">
+                    <li>
+                        <a href="#projects" class="footer__link">Projects</a>
+                    </li>
+                    <li>
+                        <a href="#about" class="footer__link">About</a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="footer__link">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="footer__socials">
+                    <a href="https://www.linkedin.com/" target="_blank" class="footer__social">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/" target="_blank" class="footer__social">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/1FvTX6QteF/" target="_blank" class="footer__social">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/abhiii2809" target="_blank" class="footer__social">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+            <p class="footer__copy">&#169; Abhi Padariya. All rights reserved</p>
+        </div>
+    </footer>
+
+    <!-- Scroll Top -->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="fa-solid fa-arrow-up scrollup__icon"></i>
+    </a>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
